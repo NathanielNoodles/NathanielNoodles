@@ -43,11 +43,11 @@ TypeScript and Python. Private while I clean it up.
 ## Before you go, water my tulip
 
 <!-- plant:start -->
-<a href="https://github.com/NathanielNoodles/NathanielNoodles/issues/new?title=water+the+plant&body=Just+press+the+green+button.+The+tulip+does+the+rest."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/plant/happy.png"><img src="assets/plant/happy.webp" width="216" alt="A potted tulip. Click to water it."></picture></a>
+<a href="https://github.com/NathanielNoodles/NathanielNoodles/issues/new?title=water+the+plant&body=Just+press+the+green+button.+The+tulip+does+the+rest."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/plant/water.png"><img src="assets/plant/water.webp" width="216" alt="A potted tulip. Click to water it."></picture></a>
 
 **[Water it](https://github.com/NathanielNoodles/NathanielNoodles/issues/new?title=water+the+plant&body=Just+press+the+green+button.+The+tulip+does+the+rest.)** (opens a GitHub issue; submit it and the plant updates in about a minute)
 
-Nobody has watered it yet. You could be first.
+<a href="https://github.com/NathanielNoodles">NathanielNoodles</a> just watered it. Watered once so far.
 <!-- plant:end -->
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/row.png"><img src="assets/row.webp" width="100%" alt="Eight plants swaying in the grass as a cursor brushes past them"></picture>
