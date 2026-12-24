@@ -32,9 +32,9 @@ Nothing failed, but one number looked off. Half the requests finished in about 1
 
 </details>
 
-## Argus-G2
+## [Argus-G2](https://github.com/NathanielNoodles/argus-glasses)
 
-**TypeScript, Python.** Private while I clean it up.
+**TypeScript, Python.** The glasses app is public. The server on my PC is private.
 
 An app for my Even Realities G2 smart glasses. It shows what's due and what's next, and if I press once and talk, my PC types it. I built it with Claude Code. This is the simulator running on example data.
 
