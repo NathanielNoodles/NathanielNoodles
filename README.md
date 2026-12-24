@@ -44,9 +44,9 @@ An app for my Even Realities G2 smart glasses. It shows what's due and what's ne
 
 <!-- plant:start -->
 <p align="center">
-<a href="https://github.com/NathanielNoodles/NathanielNoodles/issues/new?title=water+the+plant&body=Just+press+the+green+button.+The+tulip+does+the+rest."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/plant/happy.png"><img src="assets/plant/happy.webp" width="216" alt="A potted tulip. Click to water it."></picture></a><br>
+<a href="https://github.com/NathanielNoodles/NathanielNoodles/issues/new?title=water+the+plant&body=Just+press+the+green+button.+The+tulip+does+the+rest."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/plant/thirsty.png"><img src="assets/plant/thirsty.webp" width="216" alt="A potted tulip. Click to water it."></picture></a><br>
 <a href="https://github.com/NathanielNoodles/NathanielNoodles/issues/new?title=water+the+plant&body=Just+press+the+green+button.+The+tulip+does+the+rest."><b>Water it</b></a><br>
-<a href="https://github.com/NathanielNoodles">NathanielNoodles</a> watered it last. It's doing fine. Watered once so far.<br>
+<a href="https://github.com/NathanielNoodles">NathanielNoodles</a> watered it last, but that was a while ago. It's getting thirsty. Watered once so far.<br>
 <sub>Opens a GitHub issue. Submit it and the plant updates in about a minute.</sub>
 </p>
 <!-- plant:end -->
