@@ -14,9 +14,9 @@ It starts as noise because nothing is solved yet. For each trip, the code looks 
 
 </details>
 
-## OrbitBook
+## [OrbitBook](https://github.com/omaradil28/NO)
 
-**Java, Spring Boot, H2.** A private team repo.
+**Java, Spring Boot, H2.** A team project. The code lives in a teammate's repo.
 
 Rideshare launches sell space by the kilogram, so we built the booking desk: quotes, deposits, delays, refunds. There were three of us, and I led the team. I wrote the pricing, booking and cancellation rules, and the tests for them.
 
