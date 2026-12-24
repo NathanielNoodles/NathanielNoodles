@@ -36,7 +36,7 @@ console.log(JSON.stringify(frames));"""
 steps = json.loads(subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True).stdout)
 
 digits = ImageFont.truetype(str(FONTS / "CascadiaCode.ttf"), 14)
-title = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 104)
+title = ImageFont.truetype(str(FONTS / "seguisb.ttf"), 104)
 
 # A dark patch behind the name, fading out to the right, so the digits never fight with it
 shade = Image.new("L", (WIDTH, 1))

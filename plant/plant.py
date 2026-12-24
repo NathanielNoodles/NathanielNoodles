@@ -48,11 +48,12 @@ def caption(state, picture):
 def block(state, now):
     picture = look(datetime.fromisoformat(state["watered_at"]), now)
     return f"""{START}
-<a href="{WATER_URL}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/plant/{picture}.png"><img src="assets/plant/{picture}.webp" width="216" alt="A potted tulip. Click to water it."></picture></a>
-
-**[Water it]({WATER_URL})** (opens a GitHub issue; submit it and the plant updates in about a minute)
-
-{caption(state, picture)}
+<p align="center">
+<a href="{WATER_URL}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/plant/{picture}.png"><img src="assets/plant/{picture}.webp" width="216" alt="A potted tulip. Click to water it."></picture></a><br>
+<a href="{WATER_URL}"><b>Water it</b></a><br>
+{caption(state, picture)}<br>
+<sub>Opens a GitHub issue. Submit it and the plant updates in about a minute.</sub>
+</p>
 {END}"""
 
 
